@@ -71,9 +71,9 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 342.8 kB Used in GitHub's Storage 
+> 📦 342.9 kB Used in GitHub's Storage 
  > 
-> 🏆 4,172 Contributions in the Year 2026
+> 🏆 4,192 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -84,10 +84,10 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2315 commits        ███████░░░░░░░░░░░░░░░░░░   29.03 % 
-🌆 Daytime                2287 commits        ███████░░░░░░░░░░░░░░░░░░   28.68 % 
-🌃 Evening                2891 commits        █████████░░░░░░░░░░░░░░░░   36.26 % 
-🌙 Night                  481 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+🌞 Morning                2421 commits        ███████░░░░░░░░░░░░░░░░░░   28.73 % 
+🌆 Daytime                2511 commits        ███████░░░░░░░░░░░░░░░░░░   29.80 % 
+🌃 Evening                3001 commits        █████████░░░░░░░░░░░░░░░░   35.62 % 
+🌙 Night                  493 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.85 % 
 ```
 
 
@@ -95,47 +95,47 @@
 
 ```text
 💬 Programming Languages: 
-Markdown                 44 hrs 19 mins      ███████████████░░░░░░░░░░   60.64 % 
-Other                    11 hrs 6 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
-GDScript3                4 hrs 22 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
-YAML                     4 hrs 22 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
-Text                     3 hrs 4 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
+Markdown                 39 hrs 58 mins      █████████████████░░░░░░░░   66.29 % 
+Other                    7 hrs 58 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.24 % 
+GDScript3                4 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 % 
+YAML                     2 hrs 34 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
+Text                     2 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
 
 🔥 Editors: 
-Claude Code              60 hrs 45 mins      █████████████████████░░░░   83.11 % 
-cmux                     6 hrs 56 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
-Codex Exec               3 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 % 
-Terminal                 1 hr 14 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
-BraveBrowser             30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
+Claude Code              52 hrs 9 mins       ██████████████████████░░░   86.50 % 
+cmux                     4 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.31 % 
+Codex Exec               2 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
+Terminal                 51 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
+Zed                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 💻 Operating System: 
-Mac                      73 hrs 5 mins       █████████████████████████   100.00 % 
+Mac                      60 hrs 18 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 69 hrs 20 mins (94.87%)
+⏱ AI Coding Time: 59 hrs 25 mins (98.55%)
 
-✍️ 18,549 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 17,453 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 28,994,406 Input Tokens, 4,292,002 Output Tokens
+🔤 26,364,635 Input Tokens, 3,855,574 Output Tokens
 
-💵 $425.33 Estimated AI Cost This Week
+💵 $373.28 Estimated AI Cost This Week
 
-🧠 449 AI Sessions, 419 AI Prompts
+🧠 414 AI Sessions, 345 AI Prompts
 
-Opus                     18,552 lines        ████████████████████████░   97.00 % 
-Fable                    573 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
+Opus                     17,545 lines        ████████████████████████░   97.88 % 
+Fable                    380 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 6,125 characters per prompt
+📚 Verbose Prompter — average 7,167 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0.04% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -151,7 +151,7 @@ C                        1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 00:16:37 UTC
+ Last Updated on 09/12/2026 00:16:04 UTC
 <!--END_SECTION:waka-->
 
 ---
