@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Jinyang Wang 👋</h1>
 
 <p align="center">
-  AI engineer based in the UAE · Early bird coder · Python &amp; mobile enthusiast
+  AI Engineer at Presight (G42) · Based in the UAE · Early bird coder · Python &amp; mobile enthusiast
 </p>
 
 ---
@@ -21,6 +21,7 @@
 - [![App Store](https://img.shields.io/badge/App%20Store-Amortly-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/ae/app/amortly/id6762079983) — iOS loan & mortgage amortisation calculator
 - [![App Store](https://img.shields.io/badge/App%20Store-Slacken-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/slacken/id6769299457) — iOS puzzle game: untangle connected nodes until no lines cross, no timers
 - [![App Store](https://img.shields.io/badge/App%20Store-DocSafeWallet-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/app/id6826170141) [![GitHub](https://img.shields.io/badge/GitHub-docwallet-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/JinyangWang27/docwallet) — Free, private iOS wallet for the family's passports, IDs, visas and licences: local-first, encrypted, no network, open source
+- [![Web](https://img.shields.io/badge/Web-UAE%20Cashback%20Cards-2EA44F?style=flat-square&logo=googlechrome&logoColor=white)](https://jinyangwang27.github.io/uae-cashback-cards/) — Web app for comparing credit card cashback benefits in the UAE
 - [![PyPI](https://img.shields.io/badge/PyPI-ichingpy-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/ichingpy/) — Python library for I Ching divination
 - [![Crates.io](https://img.shields.io/badge/Crates.io-lunar--lite-CE412B?style=flat-square&logo=rust&logoColor=white)](https://crates.io/crates/lunar-lite) — Rust library for lunar calendar calculations
 - [![Crates.io](https://img.shields.io/badge/Crates.io-iztro-CE412B?style=flat-square&logo=rust&logoColor=white)](https://crates.io/crates/iztro) [![GitHub](https://img.shields.io/badge/GitHub-iztro--rs-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/JinyangWang27/iztro-rs) — A Rust implementation for Zi Wei Dou Shu (紫微斗数) chart generation, feature extraction, and eventually rule-based interpretation.
@@ -68,8 +69,6 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-556%20hrs%208%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
-
 **🐱 My GitHub Data** 
 
 > 📦 340.8 kB Used in GitHub's Storage 
@@ -111,32 +110,6 @@ Zed                      56 mins             ░░░░░░░░░░░�
 
 💻 Operating System: 
 Mac                      64 hrs 48 mins      █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 58 hrs 56 mins (90.95%)
-
-✍️ 17,693 lines written by AI, 2 lines written by hand (99.99% AI-written)
-
-🔤 29,693,031 Input Tokens, 4,303,073 Output Tokens
-
-💵 $473.20 Estimated AI Cost This Week
-
-🧠 358 AI Sessions, 445 AI Prompts
-
-Opus                     16,758 lines        ███████████████████████░░   90.73 % 
-Fable                    1,317 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
-Code                     230 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
-GPT                      166 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 99.99% of written lines came from AI
-📚 Verbose Prompter — average 5,944 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0.01% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
