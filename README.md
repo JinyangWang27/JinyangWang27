@@ -66,15 +66,15 @@
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-803%20hrs%2058%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-810%20hrs%208%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-643%20hrs%2043%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-650%20hrs%2022%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 345.5 kB Used in GitHub's Storage 
+> 📦 361.5 kB Used in GitHub's Storage 
  > 
-> 🏆 4,435 Contributions in the Year 2026
+> 🏆 4,481 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -85,10 +85,10 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2367 commits        ███████░░░░░░░░░░░░░░░░░░   27.38 % 
-🌆 Daytime                2546 commits        ███████░░░░░░░░░░░░░░░░░░   29.45 % 
-🌃 Evening                3230 commits        █████████░░░░░░░░░░░░░░░░   37.36 % 
-🌙 Night                  503 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
+🌞 Morning                2448 commits        ███████░░░░░░░░░░░░░░░░░░   26.86 % 
+🌆 Daytime                2746 commits        ████████░░░░░░░░░░░░░░░░░   30.13 % 
+🌃 Evening                3397 commits        █████████░░░░░░░░░░░░░░░░   37.28 % 
+🌙 Night                  522 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
 ```
 
 
@@ -96,37 +96,37 @@
 
 ```text
 💬 Programming Languages: 
-Markdown                 44 hrs 39 mins      ███████████░░░░░░░░░░░░░░   43.93 % 
-Other                    26 hrs 59 mins      ███████░░░░░░░░░░░░░░░░░░   26.56 % 
-GDScript3                11 hrs 4 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.90 % 
-Rust                     6 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
-Python                   5 hrs 48 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+Markdown                 45 hrs 57 mins      ██████████░░░░░░░░░░░░░░░   41.87 % 
+Other                    33 hrs 2 mins       ████████░░░░░░░░░░░░░░░░░   30.11 % 
+GDScript3                11 hrs 33 mins      ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
+Rust                     6 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
+Python                   6 hrs 4 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
 
 🔥 Editors: 
-Claude Code              75 hrs 38 mins      ███████████████████░░░░░░   74.41 % 
-cmux                     8 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
-BraveBrowser             4 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.14 % 
-Codex Exec               3 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
-ChatGPT                  2 hrs 47 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
+Claude Code              82 hrs 12 mins      ███████████████████░░░░░░   74.91 % 
+cmux                     9 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
+BraveBrowser             4 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
+ChatGPT                  3 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.92 % 
+Rex                      3 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.91 % 
 
 💻 Operating System: 
-Mac                      101 hrs 38 mins     █████████████████████████   100.00 % 
+Mac                      109 hrs 44 mins     █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   31 repos            ███████████░░░░░░░░░░░░░░   43.66 % 
-Rust                     16 repos            ██████░░░░░░░░░░░░░░░░░░░   22.54 % 
-Swift                    7 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
-HTML                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
-C                        1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
+Python                   33 repos            ███████████░░░░░░░░░░░░░░   45.21 % 
+Rust                     16 repos            █████░░░░░░░░░░░░░░░░░░░░   21.92 % 
+Swift                    7 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.59 % 
+HTML                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.48 % 
+C                        1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.37 % 
 ```
 
 
 
 
- Last Updated on 18/12/2026 00:19:34 UTC
+ Last Updated on 19/12/2026 00:17:32 UTC
 <!--END_SECTION:waka-->
 
 ---
