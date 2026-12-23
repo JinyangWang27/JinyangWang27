@@ -66,15 +66,15 @@
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-824%20hrs%207%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-831%20hrs%2041%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-666%20hrs%2054%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-675%20hrs%2024%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 363.2 kB Used in GitHub's Storage 
+> 📦 364.8 kB Used in GitHub's Storage 
  > 
-> 🏆 4,518 Contributions in the Year 2026
+> 🏆 4,536 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -85,10 +85,10 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2689 commits        ███████░░░░░░░░░░░░░░░░░░   26.28 % 
-🌆 Daytime                3159 commits        ████████░░░░░░░░░░░░░░░░░   30.88 % 
-🌃 Evening                3821 commits        █████████░░░░░░░░░░░░░░░░   37.35 % 
-🌙 Night                  562 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.49 % 
+🌞 Morning                2727 commits        ███████░░░░░░░░░░░░░░░░░░   26.43 % 
+🌆 Daytime                3126 commits        ████████░░░░░░░░░░░░░░░░░   30.29 % 
+🌃 Evening                3899 commits        █████████░░░░░░░░░░░░░░░░   37.78 % 
+🌙 Night                  567 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.49 % 
 ```
 
 
@@ -96,21 +96,21 @@
 
 ```text
 💬 Programming Languages: 
-Markdown                 32 hrs 33 mins      █████████░░░░░░░░░░░░░░░░   36.22 % 
-Other                    28 hrs 42 mins      ████████░░░░░░░░░░░░░░░░░   31.94 % 
-GDScript3                10 hrs 48 mins      ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
-Python                   8 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
-Rust                     2 hrs 26 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
+Markdown                 29 hrs 44 mins      █████████░░░░░░░░░░░░░░░░   36.77 % 
+Other                    26 hrs 42 mins      ████████░░░░░░░░░░░░░░░░░   33.02 % 
+Python                   7 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
+GDScript3                6 hrs 56 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
+Text                     2 hrs 34 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
 
 🔥 Editors: 
-Claude Code              62 hrs 10 mins      █████████████████░░░░░░░░   69.18 % 
-cmux                     10 hrs 1 min        ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
-ChatGPT                  3 hrs 36 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
-BraveBrowser             3 hrs 26 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
-Rex                      2 hrs 58 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
+Claude Code              52 hrs 36 mins      ████████████████░░░░░░░░░   65.04 % 
+cmux                     9 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.05 % 
+ChatGPT                  3 hrs 42 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
+BraveBrowser             3 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
+Rex                      2 hrs 54 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
 
 💻 Operating System: 
-Mac                      89 hrs 53 mins      █████████████████████████   100.00 % 
+Mac                      80 hrs 53 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -126,7 +126,7 @@ C                        1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 00:19:31 UTC
+ Last Updated on 23/12/2026 00:19:41 UTC
 <!--END_SECTION:waka-->
 
 ---
