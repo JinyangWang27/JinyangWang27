@@ -422,118 +422,6 @@ def cards() -> None:
     )
 
 
-# --- Open source contributions ----------------------------------------------------------------------------------------
-
-
-def month_range(first: str, last: str) -> list[str]:
-    """Return every month from first to last, as YYYY-MM."""
-    year, month, months = int(first[:4]), int(first[5:]), []
-    while f"{year}-{month:02}" <= last:
-        months.append(f"{year}-{month:02}")
-        year, month = (year + 1, 1) if month == 12 else (year, month + 1)
-    return months
-
-
-def is_list(repo: str) -> bool:
-    """Tell a curated awesome list from a code project."""
-    return repo.split("/")[1].startswith("awesome-")
-
-
-def short(number: int) -> str:
-    """Format a star count: 342469 becomes 342k."""
-    if number >= 10000:
-        return f"{number / 1000:.0f}k"
-    return f"{number / 1000:.1f}k" if number >= 1000 else str(number)
-
-
-def contributions() -> None:
-    """Draw the two halves of the contributions graphic on the same ground as the cards."""
-    merged, repos, soft, glow = DATA["merged"], DATA["repos"], P["soft"], P["glow"]
-
-    def ring(x: float, y: float, r: float) -> str:
-        return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r - 1:.1f}" fill="none" stroke="#fff" stroke-width="1.8"/>'
-
-    def disc(x: float, y: float, r: float) -> str:
-        return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{glow}"/>'
-
-    lists = sum(is_list(m["repo"]) for m in merged)
-    months = month_range(min(m["month"] for m in merged), max(m["month"] for m in merged))
-    height, left, right = 404, 24, W - 24
-    back = f'<rect width="{W}" height="{height}" fill="{P["ground"]}"/>'
-
-    total = str(len(merged))
-    body = back + text(total, left - 2, 92, 84, "display")
-    body += block(
-        f"pull requests merged into {len(repos)} repositories I don’t own",
-        left + outline(total, 84, "display")[1] + 14,
-        54,
-        17,
-        236,
-        24,
-    )
-    body += disc(left + 6, 129, 6.5) + text(
-        f"{len(merged) - lists} in code projects", left + 20, 134.5, 15.5, "bold", glow
-    )
-    body += ring(left + 178, 129, 6.5) + text(f"{lists} in awesome lists", left + 192, 134.5, 15.5, "bold")
-    base, step = 352, (right - left) / len(months)
-    tallest = max(sum(m["month"] == month for m in merged) for month in months)
-    pitch = min(16.6, 190 / tallest)  # busy months squeeze the dots so the columns stay below the legend
-    radius = min(7.2, step / 2 - 1.6, pitch / 2 - 0.9)
-    for index, month in enumerate(months):
-        x = left + step * (index + 0.5)
-        for level, listed in enumerate(sorted(is_list(m["repo"]) for m in merged if m["month"] == month)):
-            y = base - 10 - radius - level * pitch
-            dot = (ring if listed else disc)(x, y, radius)
-            body += f'<g class="d" style="animation-delay:{index * 0.06 + level * 0.05:.2f}s">{dot}</g>'
-        when = datetime.strptime(month, "%Y-%m")
-        if index in (0, len(months) - 1) or when.month in (1, 5, 9) and 1 < index < len(months) - 2:
-            label = when.strftime("%b %Y") if index == 0 or when.month == 1 else when.strftime("%b")
-            anchor = "start" if index == 0 else "end" if index == len(months) - 1 else "middle"
-            body += text(
-                label,
-                left if index == 0 else right if index == len(months) - 1 else x,
-                base + 24,
-                14.5,
-                "body",
-                soft,
-                anchor,
-            )
-    body += f'<path d="M{left},{base}H{right}" stroke="{P["mid"]}" stroke-width="1.5"/>'
-    drop = ".d{animation:d .5s ease-out backwards}@keyframes d{from{transform:translateY(-14px)}}"
-    save(
-        "contributions.svg",
-        W,
-        height,
-        f"{total} pull requests merged into {len(repos)} repositories",
-        drop,
-        body,
-        gap=5,
-    )
-
-    body, y = back + text("Repository", left, 40, 14.5, "body", soft), 69
-    body += text("Merged", right - 62, 40, 14.5, "body", soft, "end") + text(
-        "Stars", right, 40, 14.5, "body", soft, "end"
-    )
-    shown = repos if len(repos) <= 12 else repos[:11]
-    lines = len(shown) + (len(repos) > len(shown))
-    leading = min(31, 308 / max(lines - 1, 1))
-    for repo in shown:
-        listed, (owner, name) = is_list(repo["repo"]), repo["repo"].split("/")
-        name = f"{name} ({owner})" if name == "awesome-mcp-servers" else name
-        body += (ring if listed else disc)(left + 6, y - 5, 5.6) + text(
-            name, left + 20, y, 15, "bold" if repo["count"] > 1 else "body"
-        )
-        body += text(str(repo["count"]), right - 62, y, 15.5, "bold", "#fff", "end") + text(
-            short(repo["stars"]), right, y, 15.5, "body", "#fff", "end"
-        )
-        if repo is not repos[-1]:
-            body += f'<path d="M{left},{y + leading / 2 - 5:.1f}H{right}" stroke="{P["mid"]}" stroke-opacity=".8"/>'
-        y += leading
-    if len(repos) > len(shown):
-        body += text(f"and {len(repos) - len(shown)} more", left + 20, y, 15, "body", soft)
-    save("repositories.svg", W, height, "Merged pull requests and stars by repository", "", body, gap=5)
-
-
 def main() -> None:
     """Draw everything first and write it only when all of it worked, so a failure leaves the old images alone."""
     parser = argparse.ArgumentParser(description=__doc__)
@@ -543,7 +431,6 @@ def main() -> None:
     P.update(PALETTES[options.palette])
     banner()
     cards()
-    contributions()
     options.out.mkdir(parents=True, exist_ok=True)
     for name, svg in FILES_DRAWN.items():
         (options.out / name).write_text(svg, encoding="utf-8")
