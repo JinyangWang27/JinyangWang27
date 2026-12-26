@@ -1,0 +1,53 @@
+name: README visuals
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 00:07 in Dubai, so the new lunar date shows early in the day; the waka job runs at 00:00 UTC, about four hours later
+    - cron: "7 20 * * *"
+
+# The push uses the GH_TOKEN secret below, so the built-in token only reads.
+permissions:
+  contents: read
+
+concurrency:
+  group: readme-visuals
+
+jobs:
+  redraw:
+    name: Redraw and commit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # main only takes pull requests, except from admins. Like the waka job, this pushes with the owner's GH_TOKEN secret.
+      - uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.GH_TOKEN }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r visuals/requirements.txt
+      # A source that can't be read keeps its last good numbers. If either step fails, nothing is committed.
+      - name: Fetch the numbers
+        run: python visuals/fetch_data.py
+        env:
+          # The built-in token can't see other private repositories, so none can end up in the graphics.
+          GH_TOKEN: ${{ github.token }}
+      - name: Draw
+        run: python visuals/generate.py
+      - name: Commit when something changed
+        run: |
+          git add assets visuals/data/profile.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Redraw README visuals"
+          for attempt in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          echo "::error::Could not push after three tries."
+          exit 1
