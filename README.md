@@ -17,15 +17,6 @@
 
 ---
 
-## Open Source Contributions
-
-<p align="center">
-  <a href="https://github.com/search?q=author%3AJinyangWang27+is%3Apr+is%3Amerged+-user%3AJinyangWang27+-repo%3ASung-Huang%2FCalculation-of-commute-fee&type=pullrequests"><img src="assets/contributions.svg" width="418" alt="Pull requests merged into repositories I don&#39;t own, by month"></a>
-  <a href="https://github.com/search?q=author%3AJinyangWang27+is%3Apr+is%3Amerged+-user%3AJinyangWang27+-repo%3ASung-Huang%2FCalculation-of-commute-fee&type=pullrequests"><img src="assets/repositories.svg" width="418" alt="Merged pull requests and stars by repository"></a>
-</p>
-
----
-
 ## My Projects
 
 <p align="center">
