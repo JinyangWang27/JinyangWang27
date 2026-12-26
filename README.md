@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="assets/banner-phone.svg"><img src="assets/banner.svg" width="840" alt="Jinyang Wang, AI Engineer at Presight (G42), beside a turning star chart of the 28 lunar mansions"></picture>
+  <picture><source media="(max-width: 600px)" srcset="assets/banner-phone.svg"><img src="assets/banner.svg" width="840" alt="Jinyang Wang, AI Engineer, beside a turning star chart of the 28 lunar mansions"></picture>
 </p>
 
 <p align="center">

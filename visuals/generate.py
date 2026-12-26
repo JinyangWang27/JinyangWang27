@@ -221,10 +221,7 @@ BANNER_CSS = (
 def banner() -> None:
     """Draw the wide banner and the phone banner."""
     now = datetime.fromisoformat(DATA["date"]).replace(hour=20, tzinfo=timezone(timedelta(hours=4)))  # 8 PM in Dubai
-    title = (
-        "Jinyang Wang, AI Engineer at Presight (G42). "
-        "A turning star chart of the 28 lunar mansions with today&apos;s Moon."
-    )
+    title = "Jinyang Wang, AI Engineer. A turning star chart of the 28 lunar mansions with today&apos;s Moon."
     for name, width, height, cx, cy, scale, layout in (
         ("banner.svg", 1200, 440, 850, 432, 2.62, (56, 112, 98, 100, 27)),
         ("banner-phone.svg", 720, 710, 360, 652, 2.5, (44, 108, 98, 88, 29)),
@@ -235,14 +232,12 @@ def banner() -> None:
         body += f'<g transform="translate({cx},{cy})">{disc}</g>'
         if name == "banner.svg":
             body += text("Jinyang", x, y, size, "display") + text("Wang", x, y + leading, size, "display")
-            body += text("AI Engineer at Presight (G42)", x, y + leading + 54, small)
+            body += text("AI Engineer", x, y + leading + 54, small)
             body += text(DATA["lunar_date"], x, height - 82, 34, "han", P["glow"]) + text(
                 f"今夜月在{home}宿", x, height - 42, 25, "han", P["glow"]
             )
         else:
-            body += text("Jinyang Wang", x, y, size, "display") + text(
-                "AI Engineer at Presight (G42)", x, y + 50, small
-            )
+            body += text("Jinyang Wang", x, y, size, "display") + text("AI Engineer", x, y + 50, small)
             body += text(
                 f"{DATA['lunar_date']}　今夜月在{home}宿".replace("　", " · "), x, y + 96, 28, "han", P["glow"]
             )
